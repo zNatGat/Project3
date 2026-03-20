@@ -15,9 +15,11 @@ for i in range(nb_trades):
     else:
         gains += 1
 
+print("--------------------------------------------")
 print(f"Capital final après {nb_trades} trades : {capital:.2f} €")
 print(f"Trades gagnants : {gains}")
 print(f"Trades perdants : {pertes}")
+print("--------------------------------------------")
 
 if capital > 1000:
     print("Stratégie rentable ✅")
